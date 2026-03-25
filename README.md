@@ -1,93 +1,73 @@
 # Hi, I'm Ysidro 👋
 
-I'm a Web & Mobile Developer with 5+ years of experience building **API-driven web applications, custom WordPress plugins, and Flutter mobile apps**.  
-My work focuses on integrating external services, optimizing workflows, and creating practical solutions for real-world problems.
+I am a **Senior Web & Mobile Developer** with 8+ years of experience, currently working as a **Remote Web Developer for U.S.-based companies**. I specialize in building **high-performance API-driven applications**, custom WordPress ecosystems, and cross-platform mobile solutions using Flutter.
 
-I enjoy working on projects that involve:
-- 🔌 **Third-party API integrations**
-- 🌐 **Custom WordPress/WooCommerce development**
-- 📱 **Flutter apps with clean UI & state management**
-- 🤖 **AI-assisted development workflows**
+My expertise lies in bridging the gap between complex backend logic and seamless user experiences, with a strong focus on **technical SEO, automation, and scalable third-party integrations.**
 
 ---
 
-## 🔥 What I’m Good At
+## 🔥 Professional Expertise
 
-### 🧩 **Third-Party API Integrations**
-I have extensive experience integrating external APIs across different platforms:
+### 🧩 **Advanced API & Backend Integrations**
+I build reliable, secure, and scalable integration pipelines across diverse platforms:
+- **Modern Headless CMS & Frameworks:** Extensive experience with **Directus**, **Laravel**, and **Node.js** for decoupled architectures.
+- **Payments:** PayPal, CardNet (DR), and custom secure checkout flows.
+- **Marketing & Automation:** Google DV360, YouTube API, Facebook Business, and SendGrid.
+- **Data & CRM:** HubSpot synchronization and multi-source reporting automation.
 
-- **Payments:** PayPal, CardNet (DR), custom checkouts  
-- **Marketing:** SendGrid, Facebook Business, Google DV360, YouTube API  
-- **Maps & Location:** Google Maps, Mapbox, OpenStreetMap  
-- **CRM & Data Sync:** HubSpot, custom sync pipelines  
-- **Reporting:** Multi-API reporting & automation for marketing teams
-
-I specialize in creating **reliable, secure, and well-structured integrations** — especially for WordPress environments and custom backend services.
+### 🚀 **Technical SEO for Developers**
+I don't just build sites; I build search-engine-ready platforms. My dev-focused SEO approach includes:
+- **Performance Optimization:** Core Web Vitals, advanced caching (Redis/Object Cache), and asset minification.
+- **Structured Data:** Implementation of complex Schema.json-LD for Rich Results.
+- **Crawling & Indexing:** Optimizing XML sitemaps, robots.txt logic, and headless CMS SEO readiness.
 
 ---
 
 ## 🛠 Tech Stack
 
-**Languages**  
-`JavaScript` `Python` `Go` `PHP` `Dart` `HTML` `CSS`
+**Languages** `PHP` `JavaScript` `Dart` `Python` `Go` `HTML5` `CSS3`
 
-**Web Development**  
-`WordPress` `WooCommerce` `Node.js` `Express` `REST APIs`
+**Backend & Frameworks** `Laravel` `Directus` `Node.js` `Express` `REST & GraphQL APIs`
 
-**Frontend & Mobile**  
-`React` `Next.js` `Flutter` `TailwindCSS`
+**CMS & E-commerce** `WordPress` `WooCommerce` `Custom Plugin Development`
 
-**Tools**  
-`Git` `GitHub` `GitHub Actions` `Postman` `cURL`  
+**Frontend & Mobile** `Flutter` `React` `Next.js` `TailwindCSS`
+
+**DevOps & Tools** `Git` `GitHub Actions` `Postman` `Docker` `Linux Server Admin`
 
 ---
 
-## 💡 AI-Assisted Development
-
-I use tools like **ChatGPT, Claude, Gemini, and GitHub Copilot** to accelerate development.  
-This includes:
-- Training AI assistants with project-specific contexts  
-- Debugging before commit  
-- Code review & refactoring suggestions  
-- Performance and architecture evaluations  
-
-AI is a daily part of how I learn and build better software.
+## 🤖 AI-Driven Development
+I leverage AI as a core component of my development lifecycle to deliver faster, cleaner, and more robust code. My workflow includes:
+- **Contextual Training:** Provisioning AI assistants with project-specific documentation for architectural consistency.
+- **Automated QA:** Deep debugging and edge-case analysis before deployment.
+- **Refactoring:** Continuous optimization of legacy code for modern PHP/JS standards.
 
 ---
 
 ## 📌 Featured Projects
 
-### 🔹 **Real Estate Sync (WordPress Plugin)**
-Custom plugin that synchronizes properties from an external Real Estate platform into WordPress.  
-➡️ *API integration, custom fields, admin UI, sync workflow*
+### 🔹 **AI-Powered Meeting Transcription App**
+A mobile solution built in **Flutter** that records meetings and uses AI to generate automated summaries and action items.
+> *Keywords: Flutter, AI Integration, Cloud Storage, Audio Processing.*
 
-### 🔹 **CardNet Payment Gateway (WooCommerce)**
-WooCommerce gateway to process card payments using CardNet’s PWCheckout.js (Dominican Republic).  
-➡️ *Hosted tokenization, Payment API, secure checkout flow*
+### 🔹 **Real Estate Sync Engine (WordPress)**
+A custom-built synchronization engine that pulls real-time property data from external APIs into WordPress.
+> *Keywords: API Polling, Custom Post Types, Data Mapping, Admin UI.*
 
-### 🔹 **Flutter Expense Tracker**
-A simple, clean Flutter app for tracking expenses with dynamic charts.  
-➡️ *UI Composition, State Management*
-
-### 🔹 **Flutter Meals App**
-Navigation, filtering, and multi-screen Flutter architecture.
-
-### 🔹 **Flutter Quiz App**
-Lightweight quiz UI to practice Flutter fundamentals.
+### 🔹 **CardNet Gateway for WooCommerce**
+A specialized payment gateway for the Dominican Republic market using PWCheckout.js.
+> *Keywords: Tokenization, Security, PCI Compliance, WooCommerce Hooks.*
 
 ---
 
-## 🌍 Portfolio & Contact
+## 🌍 Connect With Me
 
-📌 **Portfolio:** https://ysidroalmonte.com  
-📌 **GitHub:** https://github.com/ysidro  
-📌 **LinkedIn:** https://www.linkedin.com/in/ysidro-almonte/
-
+- **Portfolio:** [ysidroalmonte.com](https://ysidroalmonte.com)
+- **GitHub:** [github.com/ysidro](https://github.com/ysidro)
+- **LinkedIn:** [linkedin.com/in/ysidro-almonte](https://www.linkedin.com/in/ysidro-almonte/)
 
 ---
 
-## 🤝 Let’s Connect
-
-If you're working on WordPress APIs, mobile apps, or custom integrations, feel free to reach out.  
-I'm always open to new projects, collaborations, and interesting technical challenges.
-
+### 🤝 Let's Build Something Great
+Whether you're looking for a custom WordPress integration, a robust Laravel backend, or a high-quality Flutter app, I'm open to discussing new challenges and collaborations.
