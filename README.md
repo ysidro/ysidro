@@ -82,4 +82,4 @@ I’m expanding my backend experience with **Go**, with a focus on API developme
 
 I’m open to **remote Senior WordPress / PHP Engineer roles** involving custom development, WooCommerce, and API integrations.
 
-[Portfolio](https://ysidroalmonte.com/) · [LinkedIn](https://linkedin.com/in/ysidro-almonte) · [Email](mailto:almonte.ysidro@gmail.com)
+[Portfolio](https://ysidroalmonte.com/) · [LinkedIn](https://linkedin.com/in/ysidro-almonte) 
