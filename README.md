@@ -1,176 +1,63 @@
-# Hi, I'm Ysidro Almonte 👋
+# Ysidro Almonte
 
-## Senior WordPress / PHP Engineer
+**Senior WordPress & PHP Engineer**
 
-I’m a Senior WordPress / PHP Engineer with **8+ years of experience** building custom plugins, themes, WooCommerce solutions, API-driven platforms, and high-performance websites for digital agencies, marketing teams, and U.S.-based companies.
+I build custom WordPress platforms, WooCommerce stores, and API integrations for digital agencies and businesses. Over **8+ years**, I’ve worked with teams in the United States and the Dominican Republic, turning business requirements and designs into production websites.
 
-My core expertise is in **WordPress engineering, PHP, WooCommerce, REST APIs, performance optimization, and scalable content workflows**. I also work with modern frontend technologies, cloud infrastructure, and cross-platform mobile development with **Flutter**, while expanding my backend experience with **Go**.
+My strongest work sits where content, commerce, and integrations meet. That includes custom plugins, flexible editing workflows, product customization, and synchronizing external data with WordPress.
 
-🌎 Based in the Dominican Republic · Open to remote international opportunities
+Based in the **Dominican Republic**, available for remote international opportunities.
 
----
+## Engineering experience
 
-## 🧩 Core Expertise
+- **WordPress & WooCommerce** — Custom themes and plugins, Gutenberg blocks, ACF Pro, Gravity Forms, hooks, custom post types, taxonomies, and WP-CLI.
+- **PHP & integrations** — Object-oriented PHP, MySQL, REST APIs, OAuth, Composer, payment gateways, and integrations with marketing platforms.
+- **Frontend** — JavaScript, React, Next.js, Svelte, Tailwind CSS, Sass, and Timber/Twig.
+- **Performance & delivery** — Core Web Vitals, technical SEO, caching, image optimization, Git, Cloudflare, and AWS Lightsail.
+- **Mobile** — Flutter and Dart applications with authentication, API integrations, maps, geolocation, and order workflows.
 
-### WordPress Engineering
-- Custom WordPress Themes
-- Custom Plugin Development
-- WooCommerce Development
-- ACF & Gutenberg
-- WP REST API
-- WP-CLI
-- Hooks, Filters & Actions
-- Custom Post Types & Taxonomies
-- WordPress Architecture & Content Workflows
+## Selected work
 
-### Backend & API Integrations
-- PHP / Object-Oriented PHP
-- MySQL
-- REST APIs
-- OAuth
-- Composer
-- Payment Gateway Integrations
-- SendGrid
-- HubSpot
-- Google Maps API
-- YouTube API
-- Facebook Business API
-- Google DV360
+### Custom photo products for WooCommerce
 
-### Frontend
-- JavaScript
-- HTML5 / CSS3
-- SASS
-- Tailwind CSS
-- Bootstrap
-- React.js
-- Next.js
-- Responsive Web Development
+Built a custom storefront using **Twig, Svelte, Tailwind CSS, and ACF Pro**. Customers can upload photos, crop images, preview their selections, and configure personalized products.
 
-### Performance & Infrastructure
-- Core Web Vitals
-- Lighthouse / Google PageSpeed Insights
-- Technical SEO
-- Caching & Image Optimization
-- Git / GitHub
-- Docker
-- Cloudflare
-- AWS Lightsail
-- Google Cloud Platform
+For collage products, I mapped uploaded images to specific positions using identifiers, preserving the intended layout regardless of upload order. Customization data is attached to the order during checkout.
 
-### Additional Technologies
-- Flutter / Dart
-- Go
-- Python
-- Node.js
+[Visit Acrylic Photo Print](https://acrylicphotoprint.com/)
 
----
+### Real estate API integration
 
-## 🚀 Selected Engineering Work
+Developed a WordPress integration that synchronizes property data from external APIs into structured custom post types, making listings available through the site’s content system.
 
-### Real Estate API Sync for WordPress
-Designed and developed a custom WordPress integration that synchronizes real estate property data from external APIs into structured custom post types.
+**Technologies** · PHP, WordPress, REST APIs, MySQL
 
-**Focus:** PHP · WordPress · REST APIs · Custom Post Types · MySQL
+### Custom WooCommerce payment gateway
 
----
+Developed a payment gateway for the Dominican Republic market, connecting a payment provider to the WooCommerce checkout flow.
 
-### Woo Payment Gateway Integration
-Developed a custom WooCommerce payment gateway for the Dominican Republic market, integrating payment processing into the WooCommerce checkout flow.
+**Technologies** · PHP, WooCommerce, JavaScript, Payment APIs
 
-**Focus:** PHP · WooCommerce · JavaScript · Payment APIs · WordPress Hooks
+### Campaign landing pages
 
----
+Built reusable WordPress components and landing pages for digital advertising campaigns supporting **$2M+ in media spend**. The work combined editable content, responsive layouts, tracking, and performance optimization.
 
-### Marketing Landing Page System
-Created reusable WordPress and frontend components for conversion-focused landing pages used across digital advertising campaigns supporting more than **$2M in media spend**.
+**Technologies** · WordPress, PHP, JavaScript, ACF
 
-**Focus:** WordPress · PHP · JavaScript · ACF · Performance
+## How I work
 
----
+I spent seven years in a digital agency environment, collaborating with designers, project managers, and developers across multiple client projects. My responsibilities included building from design comps, integrating services, maintaining existing codebases, and troubleshooting production issues.
 
-## 📈 Professional Impact
+I use **Claude Code, GitHub Copilot, and ChatGPT** to support implementation planning, investigate unfamiliar code, and automate repetitive development tasks. Reviewing changes and checking their behavior are part of that workflow.
 
-- **8+ years** building production web solutions
-- Delivered **15+ custom WordPress implementations**
-- Developed **30+ campaign landing pages**
-- Supported digital campaigns with **$2M+ in advertising spend**
-- Improved website performance by up to **80%**
-- Achieved **90+ Google PageSpeed scores**
-- Built integrations for real estate, e-commerce, B2B, automotive, healthcare, and marketing platforms
-- Created internal tools and automation workflows that reduced QA time by **25%**
+## Beyond WordPress
 
----
+I also build **Flutter applications** involving customer and driver interfaces, maps, location tracking, and delivery workflows.
 
-## 📱 Mobile Development
+I’m expanding my backend experience with **Go**, with a focus on API development.
 
-In addition to web engineering, I’m actively building cross-platform mobile applications with **Flutter and Dart**, including products involving:
+## Connect
 
-- Authentication and role-based user flows
-- REST API integrations
-- Maps and geolocation
-- Real-time location workflows
-- Order and delivery experiences
-- Customer and driver interfaces
-- Firebase and cloud services
+I’m open to **remote Senior WordPress / PHP Engineer roles** involving custom development, WooCommerce, and API integrations.
 
-I’m also expanding my backend engineering experience with **Go** for API-driven applications.
-
----
-
-## 🛠️ Tech Stack
-
-**Primary:**  
-`PHP` `WordPress` `WooCommerce` `MySQL` `JavaScript` `REST APIs`
-
-**Frontend:**  
-`HTML5` `CSS3` `SASS` `Tailwind CSS` `React` `Next.js`
-
-**WordPress:**  
-`ACF` `Gutenberg` `WP-CLI` `Custom Plugins` `Custom Themes` `Hooks & Filters`
-
-**Cloud & Tools:**  
-`Git` `GitHub` `Composer` `Docker` `Cloudflare` `AWS Lightsail` `Google Cloud`
-
-**Mobile & Additional:**  
-`Flutter` `Dart` `Go` `Python` `Node.js`
-
----
-
-## 💼 Experience Highlights
-
-I have worked with distributed teams and companies in the United States and the Dominican Republic, including projects in:
-
-- Real Estate
-- E-commerce
-- Automotive
-- B2B
-- Healthcare
-- Digital Advertising
-- Marketing Technology
-
-My work combines **software engineering, business requirements, performance, SEO, and conversion-focused development**.
-
----
-
-## 🔗 Connect With Me
-
-- 🌐 Portfolio: [ysidroalmonte.com](https://ysidroalmonte.com)
-- 💼 LinkedIn: [linkedin.com/in/ysidro-almonte](https://linkedin.com/in/ysidro-almonte)
-- 💻 GitHub: [github.com/ysidro](https://github.com/ysidro)
-- ✉️ Email: [almonte.ysidro@gmail.com](mailto:almonte.ysidro@gmail.com)
-
----
-
-## 🎯 Current Focus
-
-I’m currently focused on:
-
-- Senior WordPress / PHP engineering
-- WooCommerce and custom platform development
-- API integrations and backend architecture
-- Performance and scalable web systems
-- Flutter mobile applications
-- Go backend development
-
-I’m open to **remote Senior WordPress / PHP Engineer opportunities** and selected software engineering roles where my web, API, e-commerce, and mobile experience can create immediate value.
+[Portfolio](https://ysidroalmonte.com/) · [LinkedIn](https://linkedin.com/in/ysidro-almonte) · [Email](mailto:almonte.ysidro@gmail.com)
