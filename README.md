@@ -2,11 +2,33 @@
 
 **Senior WordPress & PHP Engineer**
 
+## Tech stack
+
+### WordPress & Backend
+
+[![WordPress, PHP, MySQL](https://skillicons.dev/icons?i=wordpress,php,mysql&theme=dark)](https://skillicons.dev)
+
+Custom themes & plugins · WooCommerce · ACF Pro · Gutenberg · Gravity Forms · REST APIs · WP-CLI
+
+### Frontend
+
+[![JavaScript, React, Next.js, Svelte, HTML, CSS, Sass, Tailwind CSS](https://skillicons.dev/icons?i=js,react,nextjs,svelte,html,css,sass,tailwind&theme=dark&perline=8)](https://skillicons.dev)
+
+### Infrastructure & Tools
+
+[![Git, GitHub, Docker, Cloudflare, AWS, Google Cloud](https://skillicons.dev/icons?i=git,github,docker,cloudflare,aws,gcp&theme=dark&perline=6)](https://skillicons.dev)
+
+### Mobile & Additional Languages
+
+[![Flutter, Dart, Go, Python, Node.js](https://skillicons.dev/icons?i=flutter,dart,go,py,nodejs&theme=dark&perline=5)](https://skillicons.dev)
+
 I build custom WordPress platforms, WooCommerce stores, and API integrations for digital agencies and businesses. Over **8+ years**, I’ve worked with teams in the United States and the Dominican Republic, turning business requirements and designs into production websites.
 
 My strongest work sits where content, commerce, and integrations meet. That includes custom plugins, flexible editing workflows, product customization, and synchronizing external data with WordPress.
 
 Based in the **Dominican Republic**, available for remote international opportunities.
+
+
 
 ## Engineering experience
 
